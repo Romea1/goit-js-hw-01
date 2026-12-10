@@ -2,7 +2,7 @@ const getElementWidth = (content, padding, border) => {
     const totalPadding = padding * 2;
     const totalBorder = border * 2;
     const elementWidth = content + totalPadding + totalBorder;
-    const totalWidth = content + padding * 2 + border * 2;
+  
 
     return elementWidth;
 };
